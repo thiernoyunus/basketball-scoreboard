@@ -1,38 +1,25 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Basketball Scoreboard logo" />
-</p>
+<p align="center"><img src=".github/assets/logo.png" width="112" alt="Basketball Scoreboard app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/glow.svg?title=Basketball+Scoreboard&subtitle=Keep+score+for+Home+and+Guest&logo=nba&mode=dark" />
-    <img alt="Basketball Scoreboard" src="https://shieldcn.dev/header/glow.svg?title=Basketball+Scoreboard&subtitle=Keep+score+for+Home+and+Guest&logo=nba&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Basketball Scoreboard</h1>
 
-<p align="center">
-  <a href="https://ballscoreboardproject.netlify.app/"><img alt="Live demo" src="https://shieldcn.dev/badge/Live-Demo-22c55e.svg?variant=secondary&logo=netlify" /></a>
-  <a href="https://github.com/thiernoyunus/basketball-scoreboard"><img alt="JavaScript" src="https://shieldcn.dev/badge/JavaScript-Vanilla-f7df1e.svg?variant=secondary&logo=javascript" /></a>
-  <a href="https://github.com/thiernoyunus/basketball-scoreboard"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/basketball-scoreboard.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/basketball-scoreboard/stargazers"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/basketball-scoreboard.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>Keep score for Home and Guest.</strong></p>
 
-A two-team scoreboard (Home and Guest) with +1, +2 and +3 buttons for each team and a New Game button that resets both scores.
+<p align="center"><a href="https://ballscoreboardproject.netlify.app/">Try it live</a> · Free · runs in your browser</p>
 
-**Live demo:** <https://ballscoreboardproject.netlify.app/>
+![Basketball Scoreboard showing Home 8 and Guest 7 with plus-one, plus-two and plus-three buttons](docs/images/basketball-scoreboard.jpg)
 
-## Getting started
+## Tap to score
 
-Install the dependencies and run the project:
+Each team has **+1**, **+2** and **+3** buttons that add to its glowing digital score. **New Game** sets both back to zero.
 
-```
-npm install
-npm start
-```
+## Get started
 
-## Built with
+[Open the live page](https://ballscoreboardproject.netlify.app/) and start scoring.
 
-HTML, CSS and JavaScript, run with [Vite](https://vitejs.dev/) (see the Vite docs to learn more about configuring it).
+## Build it yourself
+
+Run `npm install`, then `npm start`.
 
 ## Credit
 
-Built as part of a [Scrimba](https://scrimba.com/courses) course. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
+Built as a [Scrimba](https://scrimba.com/courses) course project. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
